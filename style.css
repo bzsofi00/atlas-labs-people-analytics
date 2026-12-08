@@ -1,0 +1,36 @@
+body {
+    font-family: Segoe UI, Arial, sans-serif;
+    max-width: 1200px;
+    margin: auto;
+    padding: 30px;
+    background: #f8f9fa;
+    color: #333;
+}
+
+.hero {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.hero h1 {
+    color: #183153;
+    font-size: 3rem;
+}
+
+section {
+    margin-bottom: 60px;
+}
+
+img {
+    width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,.15);
+}
+
+.insight-box {
+    margin-top: 20px;
+    padding: 20px;
+    background: white;
+    border-left: 6px solid #d4a017;
+    border-radius: 8px;
+}
