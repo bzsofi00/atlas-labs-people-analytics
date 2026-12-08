@@ -21,7 +21,7 @@ The dashboard was developed using DAX, Power Query, and dimensional modeling tec
 
 ### Executive Overview
 
-![Overview](AtlasLabs_overview-dashboard.jpg)
+![Overview](images/AtlasLabs_overview-dashboard.jpg)
 
 Provides a high-level summary of:
 - Total workforce
@@ -34,7 +34,7 @@ Provides a high-level summary of:
 
 ### Workforce Demographics
 
-![Demographics](AtlasLabs_demographics-dashboard.jpg)
+![Demographics](images/AtlasLabs_demographics-dashboard.jpg)
 
 Analyzes:
 - Age distribution
@@ -46,7 +46,7 @@ Analyzes:
 
 ### Performance Tracker
 
-![Performance](AtlasLabs_performance-dashboard.jpg)
+![Performance](images/AtlasLabs_performance-dashboard.jpg)
 
 Tracks:
 - Employee performance ratings
@@ -58,7 +58,7 @@ Tracks:
 
 ### Employee Churn Analysis
 
-![Churn](AtlasLabs_churn-dashboard.jpg)
+![Churn](images/AtlasLabs_churn-dashboard.jpg)
 
 Investigates:
 - Churn by tenure
